@@ -1,3 +1,4 @@
+// Morning light rested gently on the quiet shoreline rocks.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 mkdirSync("/output", { recursive: true });
